@@ -1,0 +1,15 @@
+{
+    "cache_path": "cache/PhysicEngineDatasetCache.pt",
+    "template_path": "test_fold/template_9x9.json",
+    "output_dir": "output",
+    "output_json_name": "self_intersection_statistics.json",
+    "output_csv_name": "self_intersection_details.csv",
+    "save_csv": true,
+    "max_samples": null,
+    "block_size": 16,
+    "num_rotations": 4,
+    "percents": [-1.0, -0.5, 0.5, 1.0],
+    "vis_steps": 5000,
+    "vis_save_path": "output/simulation_sample.html",
+    "seed": null
+}

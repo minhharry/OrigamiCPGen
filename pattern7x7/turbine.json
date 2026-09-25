@@ -1,0 +1,1646 @@
+{
+    "metadata": {
+        "rows": 7,
+        "cols": 7
+    },
+    "nodes": {
+        "0": [
+            -3.0,
+            3.0
+        ],
+        "1": [
+            -2.0,
+            3.0
+        ],
+        "2": [
+            -1.0,
+            3.0
+        ],
+        "3": [
+            0.0,
+            3.0
+        ],
+        "4": [
+            1.0,
+            3.0
+        ],
+        "5": [
+            2.0,
+            3.0
+        ],
+        "6": [
+            3.0,
+            3.0
+        ],
+        "7": [
+            -3.0,
+            2.0
+        ],
+        "8": [
+            -2.0,
+            2.0
+        ],
+        "9": [
+            -1.0,
+            2.0
+        ],
+        "10": [
+            0.0,
+            2.0
+        ],
+        "11": [
+            1.0,
+            2.0
+        ],
+        "12": [
+            2.0,
+            2.0
+        ],
+        "13": [
+            3.0,
+            2.0
+        ],
+        "14": [
+            -3.0,
+            1.0
+        ],
+        "15": [
+            -2.0,
+            1.0
+        ],
+        "16": [
+            -1.0,
+            1.0
+        ],
+        "17": [
+            0.0,
+            1.0
+        ],
+        "18": [
+            1.0,
+            1.0
+        ],
+        "19": [
+            2.0,
+            1.0
+        ],
+        "20": [
+            3.0,
+            1.0
+        ],
+        "21": [
+            -3.0,
+            0.0
+        ],
+        "22": [
+            -2.0,
+            0.0
+        ],
+        "23": [
+            -1.0,
+            0.0
+        ],
+        "24": [
+            0.0,
+            0.0
+        ],
+        "25": [
+            1.0,
+            0.0
+        ],
+        "26": [
+            2.0,
+            0.0
+        ],
+        "27": [
+            3.0,
+            0.0
+        ],
+        "28": [
+            -3.0,
+            -1.0
+        ],
+        "29": [
+            -2.0,
+            -1.0
+        ],
+        "30": [
+            -1.0,
+            -1.0
+        ],
+        "31": [
+            0.0,
+            -1.0
+        ],
+        "32": [
+            1.0,
+            -1.0
+        ],
+        "33": [
+            2.0,
+            -1.0
+        ],
+        "34": [
+            3.0,
+            -1.0
+        ],
+        "35": [
+            -3.0,
+            -2.0
+        ],
+        "36": [
+            -2.0,
+            -2.0
+        ],
+        "37": [
+            -1.0,
+            -2.0
+        ],
+        "38": [
+            0.0,
+            -2.0
+        ],
+        "39": [
+            1.0,
+            -2.0
+        ],
+        "40": [
+            2.0,
+            -2.0
+        ],
+        "41": [
+            3.0,
+            -2.0
+        ],
+        "42": [
+            -3.0,
+            -3.0
+        ],
+        "43": [
+            -2.0,
+            -3.0
+        ],
+        "44": [
+            -1.0,
+            -3.0
+        ],
+        "45": [
+            0.0,
+            -3.0
+        ],
+        "46": [
+            1.0,
+            -3.0
+        ],
+        "47": [
+            2.0,
+            -3.0
+        ],
+        "48": [
+            3.0,
+            -3.0
+        ]
+    },
+    "edges": [
+        {
+            "u": 0,
+            "v": 1,
+            "value": 0.0,
+            "attributes": [
+                8,
+                null,
+                0,
+                1
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 0,
+            "v": 7,
+            "value": 0.0,
+            "attributes": [
+                null,
+                8,
+                0,
+                7
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 0,
+            "v": 8,
+            "value": -1.57,
+            "attributes": [
+                7,
+                1,
+                0,
+                8
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 1,
+            "v": 2,
+            "value": 0.0,
+            "attributes": [
+                8,
+                null,
+                1,
+                2
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 1,
+            "v": 8,
+            "value": 0.0,
+            "attributes": [
+                0,
+                2,
+                1,
+                8
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 2,
+            "v": 3,
+            "value": 0.0,
+            "attributes": [
+                10,
+                null,
+                2,
+                3
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 2,
+            "v": 9,
+            "value": 0.0,
+            "attributes": [
+                8,
+                10,
+                2,
+                9
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 2,
+            "v": 10,
+            "value": 0.0,
+            "attributes": [
+                9,
+                3,
+                2,
+                10
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 2,
+            "v": 8,
+            "value": 0.0,
+            "attributes": [
+                1,
+                9,
+                2,
+                8
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 3,
+            "v": 4,
+            "value": 0.0,
+            "attributes": [
+                10,
+                null,
+                3,
+                4
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 3,
+            "v": 10,
+            "value": 3.14,
+            "attributes": [
+                2,
+                4,
+                3,
+                10
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 4,
+            "v": 5,
+            "value": 0.0,
+            "attributes": [
+                12,
+                null,
+                4,
+                5
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 4,
+            "v": 11,
+            "value": 0.0,
+            "attributes": [
+                10,
+                12,
+                4,
+                11
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 4,
+            "v": 12,
+            "value": 0.0,
+            "attributes": [
+                11,
+                5,
+                4,
+                12
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 4,
+            "v": 10,
+            "value": 0.0,
+            "attributes": [
+                3,
+                11,
+                4,
+                10
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 5,
+            "v": 6,
+            "value": 0.0,
+            "attributes": [
+                12,
+                null,
+                5,
+                6
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 5,
+            "v": 12,
+            "value": 0.0,
+            "attributes": [
+                4,
+                6,
+                5,
+                12
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 6,
+            "v": 13,
+            "value": 0.0,
+            "attributes": [
+                12,
+                null,
+                6,
+                13
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 6,
+            "v": 12,
+            "value": -1.57,
+            "attributes": [
+                5,
+                13,
+                6,
+                12
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 7,
+            "v": 8,
+            "value": 0.0,
+            "attributes": [
+                14,
+                0,
+                7,
+                8
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 7,
+            "v": 14,
+            "value": 0.0,
+            "attributes": [
+                null,
+                8,
+                7,
+                14
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 8,
+            "v": 9,
+            "value": 0.0,
+            "attributes": [
+                16,
+                2,
+                8,
+                9
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 8,
+            "v": 15,
+            "value": 0.0,
+            "attributes": [
+                14,
+                16,
+                8,
+                15
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 8,
+            "v": 16,
+            "value": -1.57,
+            "attributes": [
+                15,
+                9,
+                8,
+                16
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 8,
+            "v": 14,
+            "value": 0.0,
+            "attributes": [
+                7,
+                15,
+                8,
+                14
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 9,
+            "v": 10,
+            "value": 0.0,
+            "attributes": [
+                16,
+                2,
+                9,
+                10
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 9,
+            "v": 16,
+            "value": 0.0,
+            "attributes": [
+                8,
+                10,
+                9,
+                16
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 10,
+            "v": 11,
+            "value": 0.0,
+            "attributes": [
+                18,
+                4,
+                10,
+                11
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 10,
+            "v": 17,
+            "value": 3.14,
+            "attributes": [
+                16,
+                18,
+                10,
+                17
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 10,
+            "v": 18,
+            "value": 0.0,
+            "attributes": [
+                17,
+                11,
+                10,
+                18
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 10,
+            "v": 16,
+            "value": 0.0,
+            "attributes": [
+                9,
+                17,
+                10,
+                16
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 11,
+            "v": 12,
+            "value": 0.0,
+            "attributes": [
+                18,
+                4,
+                11,
+                12
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 11,
+            "v": 18,
+            "value": 0.0,
+            "attributes": [
+                10,
+                12,
+                11,
+                18
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 12,
+            "v": 13,
+            "value": 0.0,
+            "attributes": [
+                20,
+                6,
+                12,
+                13
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 12,
+            "v": 19,
+            "value": 0.0,
+            "attributes": [
+                18,
+                20,
+                12,
+                19
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 12,
+            "v": 20,
+            "value": 0.0,
+            "attributes": [
+                19,
+                13,
+                12,
+                20
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 12,
+            "v": 18,
+            "value": -1.57,
+            "attributes": [
+                11,
+                19,
+                12,
+                18
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 13,
+            "v": 20,
+            "value": 0.0,
+            "attributes": [
+                12,
+                null,
+                13,
+                20
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 14,
+            "v": 15,
+            "value": 0.0,
+            "attributes": [
+                22,
+                8,
+                14,
+                15
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 14,
+            "v": 21,
+            "value": 0.0,
+            "attributes": [
+                null,
+                22,
+                14,
+                21
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 14,
+            "v": 22,
+            "value": 0.0,
+            "attributes": [
+                21,
+                15,
+                14,
+                22
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 15,
+            "v": 16,
+            "value": 0.0,
+            "attributes": [
+                22,
+                8,
+                15,
+                16
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 15,
+            "v": 22,
+            "value": 0.0,
+            "attributes": [
+                14,
+                16,
+                15,
+                22
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 16,
+            "v": 17,
+            "value": 0.0,
+            "attributes": [
+                24,
+                10,
+                16,
+                17
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 16,
+            "v": 23,
+            "value": 0.0,
+            "attributes": [
+                22,
+                24,
+                16,
+                23
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 16,
+            "v": 24,
+            "value": -1.57,
+            "attributes": [
+                23,
+                17,
+                16,
+                24
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 16,
+            "v": 22,
+            "value": 0.0,
+            "attributes": [
+                15,
+                23,
+                16,
+                22
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 17,
+            "v": 18,
+            "value": 0.0,
+            "attributes": [
+                24,
+                10,
+                17,
+                18
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 17,
+            "v": 24,
+            "value": 3.14,
+            "attributes": [
+                16,
+                18,
+                17,
+                24
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 18,
+            "v": 19,
+            "value": 0.0,
+            "attributes": [
+                26,
+                12,
+                18,
+                19
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 18,
+            "v": 25,
+            "value": 0.0,
+            "attributes": [
+                24,
+                26,
+                18,
+                25
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 18,
+            "v": 26,
+            "value": 0.0,
+            "attributes": [
+                25,
+                19,
+                18,
+                26
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 18,
+            "v": 24,
+            "value": -1.57,
+            "attributes": [
+                17,
+                25,
+                18,
+                24
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 19,
+            "v": 20,
+            "value": 0.0,
+            "attributes": [
+                26,
+                12,
+                19,
+                20
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 19,
+            "v": 26,
+            "value": 0.0,
+            "attributes": [
+                18,
+                20,
+                19,
+                26
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 20,
+            "v": 27,
+            "value": 0.0,
+            "attributes": [
+                26,
+                null,
+                20,
+                27
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 20,
+            "v": 26,
+            "value": 0.0,
+            "attributes": [
+                19,
+                27,
+                20,
+                26
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 21,
+            "v": 22,
+            "value": 3.14,
+            "attributes": [
+                28,
+                14,
+                21,
+                22
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 21,
+            "v": 28,
+            "value": 0.0,
+            "attributes": [
+                null,
+                22,
+                21,
+                28
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 22,
+            "v": 23,
+            "value": 3.14,
+            "attributes": [
+                30,
+                16,
+                22,
+                23
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 22,
+            "v": 29,
+            "value": 0.0,
+            "attributes": [
+                28,
+                30,
+                22,
+                29
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 22,
+            "v": 30,
+            "value": 0.0,
+            "attributes": [
+                29,
+                23,
+                22,
+                30
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 22,
+            "v": 28,
+            "value": 0.0,
+            "attributes": [
+                21,
+                29,
+                22,
+                28
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 23,
+            "v": 24,
+            "value": 3.14,
+            "attributes": [
+                30,
+                16,
+                23,
+                24
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 23,
+            "v": 30,
+            "value": 0.0,
+            "attributes": [
+                22,
+                24,
+                23,
+                30
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 24,
+            "v": 25,
+            "value": 3.14,
+            "attributes": [
+                32,
+                18,
+                24,
+                25
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 24,
+            "v": 31,
+            "value": 3.14,
+            "attributes": [
+                30,
+                32,
+                24,
+                31
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 24,
+            "v": 32,
+            "value": -1.57,
+            "attributes": [
+                31,
+                25,
+                24,
+                32
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 24,
+            "v": 30,
+            "value": -1.57,
+            "attributes": [
+                23,
+                31,
+                24,
+                30
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 25,
+            "v": 26,
+            "value": 3.14,
+            "attributes": [
+                32,
+                18,
+                25,
+                26
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 25,
+            "v": 32,
+            "value": 0.0,
+            "attributes": [
+                24,
+                26,
+                25,
+                32
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 26,
+            "v": 27,
+            "value": 3.14,
+            "attributes": [
+                34,
+                20,
+                26,
+                27
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 26,
+            "v": 33,
+            "value": 0.0,
+            "attributes": [
+                32,
+                34,
+                26,
+                33
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 26,
+            "v": 34,
+            "value": 0.0,
+            "attributes": [
+                33,
+                27,
+                26,
+                34
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 26,
+            "v": 32,
+            "value": 0.0,
+            "attributes": [
+                25,
+                33,
+                26,
+                32
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 27,
+            "v": 34,
+            "value": 0.0,
+            "attributes": [
+                26,
+                null,
+                27,
+                34
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 28,
+            "v": 29,
+            "value": 0.0,
+            "attributes": [
+                36,
+                22,
+                28,
+                29
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 28,
+            "v": 35,
+            "value": 0.0,
+            "attributes": [
+                null,
+                36,
+                28,
+                35
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 28,
+            "v": 36,
+            "value": 0.0,
+            "attributes": [
+                35,
+                29,
+                28,
+                36
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 29,
+            "v": 30,
+            "value": 0.0,
+            "attributes": [
+                36,
+                22,
+                29,
+                30
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 29,
+            "v": 36,
+            "value": 0.0,
+            "attributes": [
+                28,
+                30,
+                29,
+                36
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 30,
+            "v": 31,
+            "value": 0.0,
+            "attributes": [
+                38,
+                24,
+                30,
+                31
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 30,
+            "v": 37,
+            "value": 0.0,
+            "attributes": [
+                36,
+                38,
+                30,
+                37
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 30,
+            "v": 38,
+            "value": 0.0,
+            "attributes": [
+                37,
+                31,
+                30,
+                38
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 30,
+            "v": 36,
+            "value": -1.57,
+            "attributes": [
+                29,
+                37,
+                30,
+                36
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 31,
+            "v": 32,
+            "value": 0.0,
+            "attributes": [
+                38,
+                24,
+                31,
+                32
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 31,
+            "v": 38,
+            "value": 3.14,
+            "attributes": [
+                30,
+                32,
+                31,
+                38
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 32,
+            "v": 33,
+            "value": 0.0,
+            "attributes": [
+                40,
+                26,
+                32,
+                33
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 32,
+            "v": 39,
+            "value": 0.0,
+            "attributes": [
+                38,
+                40,
+                32,
+                39
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 32,
+            "v": 40,
+            "value": -1.57,
+            "attributes": [
+                39,
+                33,
+                32,
+                40
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 32,
+            "v": 38,
+            "value": 0.0,
+            "attributes": [
+                31,
+                39,
+                32,
+                38
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 33,
+            "v": 34,
+            "value": 0.0,
+            "attributes": [
+                40,
+                26,
+                33,
+                34
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 33,
+            "v": 40,
+            "value": 0.0,
+            "attributes": [
+                32,
+                34,
+                33,
+                40
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 34,
+            "v": 41,
+            "value": 0.0,
+            "attributes": [
+                40,
+                null,
+                34,
+                41
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 34,
+            "v": 40,
+            "value": 0.0,
+            "attributes": [
+                33,
+                41,
+                34,
+                40
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 35,
+            "v": 36,
+            "value": 0.0,
+            "attributes": [
+                42,
+                28,
+                35,
+                36
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 35,
+            "v": 42,
+            "value": 0.0,
+            "attributes": [
+                null,
+                36,
+                35,
+                42
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 36,
+            "v": 37,
+            "value": 0.0,
+            "attributes": [
+                44,
+                30,
+                36,
+                37
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 36,
+            "v": 43,
+            "value": 0.0,
+            "attributes": [
+                42,
+                44,
+                36,
+                43
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 36,
+            "v": 44,
+            "value": 0.0,
+            "attributes": [
+                43,
+                37,
+                36,
+                44
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 36,
+            "v": 42,
+            "value": -1.57,
+            "attributes": [
+                35,
+                43,
+                36,
+                42
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 37,
+            "v": 38,
+            "value": 0.0,
+            "attributes": [
+                44,
+                30,
+                37,
+                38
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 37,
+            "v": 44,
+            "value": 0.0,
+            "attributes": [
+                36,
+                38,
+                37,
+                44
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 38,
+            "v": 39,
+            "value": 0.0,
+            "attributes": [
+                46,
+                32,
+                38,
+                39
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 38,
+            "v": 45,
+            "value": 3.14,
+            "attributes": [
+                44,
+                46,
+                38,
+                45
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 38,
+            "v": 46,
+            "value": 0.0,
+            "attributes": [
+                45,
+                39,
+                38,
+                46
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 38,
+            "v": 44,
+            "value": 0.0,
+            "attributes": [
+                37,
+                45,
+                38,
+                44
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 39,
+            "v": 40,
+            "value": 0.0,
+            "attributes": [
+                46,
+                32,
+                39,
+                40
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 39,
+            "v": 46,
+            "value": 0.0,
+            "attributes": [
+                38,
+                40,
+                39,
+                46
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 40,
+            "v": 41,
+            "value": 0.0,
+            "attributes": [
+                48,
+                34,
+                40,
+                41
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 40,
+            "v": 47,
+            "value": 0.0,
+            "attributes": [
+                46,
+                48,
+                40,
+                47
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 40,
+            "v": 48,
+            "value": -1.57,
+            "attributes": [
+                47,
+                41,
+                40,
+                48
+            ],
+            "edge_type": "Diagonal\\"
+        },
+        {
+            "u": 40,
+            "v": 46,
+            "value": 0.0,
+            "attributes": [
+                39,
+                47,
+                40,
+                46
+            ],
+            "edge_type": "Diagonal/"
+        },
+        {
+            "u": 41,
+            "v": 48,
+            "value": 0.0,
+            "attributes": [
+                40,
+                null,
+                41,
+                48
+            ],
+            "edge_type": "Vertical"
+        },
+        {
+            "u": 42,
+            "v": 43,
+            "value": 0.0,
+            "attributes": [
+                null,
+                36,
+                42,
+                43
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 43,
+            "v": 44,
+            "value": 0.0,
+            "attributes": [
+                null,
+                36,
+                43,
+                44
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 44,
+            "v": 45,
+            "value": 0.0,
+            "attributes": [
+                null,
+                38,
+                44,
+                45
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 45,
+            "v": 46,
+            "value": 0.0,
+            "attributes": [
+                null,
+                38,
+                45,
+                46
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 46,
+            "v": 47,
+            "value": 0.0,
+            "attributes": [
+                null,
+                40,
+                46,
+                47
+            ],
+            "edge_type": "Horizontal"
+        },
+        {
+            "u": 47,
+            "v": 48,
+            "value": 0.0,
+            "attributes": [
+                null,
+                40,
+                47,
+                48
+            ],
+            "edge_type": "Horizontal"
+        }
+    ]
+}

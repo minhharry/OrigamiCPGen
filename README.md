@@ -1,0 +1,1 @@
+python .\inference_pipeline.py --checkpoint ckpt/PTUcheckpoint/checkpoint_epoch_400.pth,ckpt/SMTcheckpoint/checkpoint_epoch_400.pth --glob_dir E:\Downloads\target --num_glob_files 1 

@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+imgui.ini
+.polyscope.ini
+
+/ckpt/**/*.pth
+
+/inference_output/
+
+/cache/
+/data_images/
+/data/data_2/
+/optimization_results/
+
+temp.ipynb
+
+/**/.DS_Store

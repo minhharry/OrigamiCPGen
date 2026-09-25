@@ -1,0 +1,1234 @@
+{
+    "metadata": {
+        "dataset_type": "datasetptu",
+        "cache_path": "cache/PhysicEngineDatasetCache.pt",
+        "cache_folder": null,
+        "cache_filename_prefix": null,
+        "template_path": "test_fold/template_9x9.json",
+        "num_mesh_triangles": 128,
+        "num_mesh_vertices": 81,
+        "total_samples_analyzed": 241312,
+        "elapsed_seconds": 30.323840141296387,
+        "throughput_samples_per_sec": 7957.831161079442,
+        "timestamp": "2026-08-29 21:22:36"
+    },
+    "overall_summary": {
+        "total_samples": 241312,
+        "self_intersecting_samples": 80609,
+        "self_intersecting_rate_pct": 33.40447221853866,
+        "clean_samples": 160703,
+        "clean_rate_pct": 66.59552778146136,
+        "intersecting_pairs_all_samples": {
+            "count": 241312,
+            "mean": 21.721945033815143,
+            "std": 53.29803196144205,
+            "min": 0.0,
+            "q25": 0.0,
+            "median": 0.0,
+            "q75": 19.0,
+            "q90": 74.0,
+            "q95": 123.0,
+            "q99": 237.0,
+            "max": 1377.0
+        },
+        "intersecting_pairs_intersecting_only": {
+            "count": 80609,
+            "mean": 65.02705653214902,
+            "std": 75.41808786784173,
+            "min": 1.0,
+            "q25": 18.0,
+            "median": 40.0,
+            "q75": 86.0,
+            "q90": 153.0,
+            "q95": 201.0,
+            "q99": 352.0,
+            "max": 1377.0
+        }
+    },
+    "breakdown_by_max_fold_angle": {
+        "0-45_deg": {
+            "total_samples": 8384,
+            "self_intersecting_samples": 0,
+            "clean_samples": 8384,
+            "intersection_rate_pct": 0.0,
+            "pair_stats": {
+                "count": 8384,
+                "mean": 0.0,
+                "std": 0.0,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 0.0,
+                "q95": 0.0,
+                "q99": 0.0,
+                "max": 0.0
+            }
+        },
+        "45-90_deg": {
+            "total_samples": 119168,
+            "self_intersecting_samples": 2298,
+            "clean_samples": 116870,
+            "intersection_rate_pct": 1.9283700322234156,
+            "pair_stats": {
+                "count": 119168,
+                "mean": 0.38975228249194416,
+                "std": 4.235381091051206,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 0.0,
+                "q95": 0.0,
+                "q99": 13.0,
+                "max": 196.0
+            }
+        },
+        "90-135_deg": {
+            "total_samples": 8336,
+            "self_intersecting_samples": 696,
+            "clean_samples": 7640,
+            "intersection_rate_pct": 8.349328214971209,
+            "pair_stats": {
+                "count": 8336,
+                "mean": 4.166026871401152,
+                "std": 27.682889962759614,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 0.0,
+                "q95": 19.0,
+                "q99": 93.0,
+                "max": 368.0
+            }
+        },
+        "135-180_deg": {
+            "total_samples": 105424,
+            "self_intersecting_samples": 77615,
+            "clean_samples": 27809,
+            "intersection_rate_pct": 73.62175595689786,
+            "pair_stats": {
+                "count": 105424,
+                "mean": 48.950827136135985,
+                "std": 71.43986347188017,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 25.0,
+                "q75": 67.0,
+                "q90": 135.0,
+                "q95": 186.0,
+                "q99": 328.0,
+                "max": 1377.0
+            }
+        }
+    },
+    "breakdown_by_active_creases": {
+        "8_creases": {
+            "total_samples": 688,
+            "self_intersecting_samples": 0,
+            "clean_samples": 688,
+            "intersection_rate_pct": 0.0,
+            "pair_stats": {
+                "count": 688,
+                "mean": 0.0,
+                "std": 0.0,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 0.0,
+                "q95": 0.0,
+                "q99": 0.0,
+                "max": 0.0
+            }
+        },
+        "12_creases": {
+            "total_samples": 1856,
+            "self_intersecting_samples": 176,
+            "clean_samples": 1680,
+            "intersection_rate_pct": 9.482758620689655,
+            "pair_stats": {
+                "count": 1856,
+                "mean": 0.9612068965517241,
+                "std": 3.5999586097171417,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 0.0,
+                "q95": 14.0,
+                "q99": 20.0,
+                "max": 20.0
+            }
+        },
+        "14_creases": {
+            "total_samples": 800,
+            "self_intersecting_samples": 80,
+            "clean_samples": 720,
+            "intersection_rate_pct": 10.0,
+            "pair_stats": {
+                "count": 800,
+                "mean": 0.88,
+                "std": 3.1789306378088846,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 0.6000000000001364,
+                "q95": 6.0,
+                "q99": 20.0,
+                "max": 20.0
+            }
+        },
+        "16_creases": {
+            "total_samples": 10720,
+            "self_intersecting_samples": 1616,
+            "clean_samples": 9104,
+            "intersection_rate_pct": 15.074626865671641,
+            "pair_stats": {
+                "count": 10720,
+                "mean": 2.3882462686567165,
+                "std": 7.045773311091697,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 10.100000000000364,
+                "q95": 20.0,
+                "q99": 32.0,
+                "max": 48.0
+            }
+        },
+        "18_creases": {
+            "total_samples": 2192,
+            "self_intersecting_samples": 552,
+            "clean_samples": 1640,
+            "intersection_rate_pct": 25.18248175182482,
+            "pair_stats": {
+                "count": 2192,
+                "mean": 3.2121350364963503,
+                "std": 7.811661844325209,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 1.0,
+                "q90": 8.0,
+                "q95": 26.0,
+                "q99": 36.0,
+                "max": 36.0
+            }
+        },
+        "20_creases": {
+            "total_samples": 13744,
+            "self_intersecting_samples": 2576,
+            "clean_samples": 11168,
+            "intersection_rate_pct": 18.742724097788127,
+            "pair_stats": {
+                "count": 13744,
+                "mean": 4.8417491268917345,
+                "std": 13.295110144365092,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 19.0,
+                "q95": 39.0,
+                "q99": 66.0,
+                "max": 90.0
+            }
+        },
+        "21_creases": {
+            "total_samples": 352,
+            "self_intersecting_samples": 104,
+            "clean_samples": 248,
+            "intersection_rate_pct": 29.545454545454547,
+            "pair_stats": {
+                "count": 352,
+                "mean": 4.159090909090909,
+                "std": 7.929212908944487,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 5.0,
+                "q90": 16.0,
+                "q95": 19.0,
+                "q99": 28.0,
+                "max": 51.0
+            }
+        },
+        "22_creases": {
+            "total_samples": 7216,
+            "self_intersecting_samples": 1992,
+            "clean_samples": 5224,
+            "intersection_rate_pct": 27.605321507760532,
+            "pair_stats": {
+                "count": 7216,
+                "mean": 7.412416851441241,
+                "std": 15.413393725335817,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 5.0,
+                "q90": 31.0,
+                "q95": 46.0,
+                "q99": 62.0,
+                "max": 83.0
+            }
+        },
+        "23_creases": {
+            "total_samples": 240,
+            "self_intersecting_samples": 56,
+            "clean_samples": 184,
+            "intersection_rate_pct": 23.333333333333332,
+            "pair_stats": {
+                "count": 240,
+                "mean": 7.633333333333334,
+                "std": 16.46912937049868,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 21.999999999999886,
+                "q95": 56.0,
+                "q99": 62.0,
+                "max": 62.0
+            }
+        },
+        "24_creases": {
+            "total_samples": 32560,
+            "self_intersecting_samples": 9293,
+            "clean_samples": 23267,
+            "intersection_rate_pct": 28.541154791154792,
+            "pair_stats": {
+                "count": 32560,
+                "mean": 9.178378378378378,
+                "std": 20.002456834954685,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 5.0,
+                "q90": 35.0,
+                "q95": 51.0,
+                "q99": 94.0,
+                "max": 139.0
+            }
+        },
+        "25_creases": {
+            "total_samples": 1712,
+            "self_intersecting_samples": 496,
+            "clean_samples": 1216,
+            "intersection_rate_pct": 28.971962616822427,
+            "pair_stats": {
+                "count": 1712,
+                "mean": 11.668808411214954,
+                "std": 24.717010658043495,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 2.0,
+                "q90": 60.0,
+                "q95": 81.0,
+                "q99": 82.0,
+                "max": 82.0
+            }
+        },
+        "26_creases": {
+            "total_samples": 11760,
+            "self_intersecting_samples": 3712,
+            "clean_samples": 8048,
+            "intersection_rate_pct": 31.564625850340132,
+            "pair_stats": {
+                "count": 11760,
+                "mean": 8.114285714285714,
+                "std": 17.317911768663418,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 7.0,
+                "q90": 29.0,
+                "q95": 46.0,
+                "q99": 82.0,
+                "max": 147.0
+            }
+        },
+        "27_creases": {
+            "total_samples": 928,
+            "self_intersecting_samples": 208,
+            "clean_samples": 720,
+            "intersection_rate_pct": 22.413793103448278,
+            "pair_stats": {
+                "count": 928,
+                "mean": 5.214439655172414,
+                "std": 15.716930475297142,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 18.0,
+                "q95": 33.0,
+                "q99": 88.0,
+                "max": 88.0
+            }
+        },
+        "28_creases": {
+            "total_samples": 28688,
+            "self_intersecting_samples": 8992,
+            "clean_samples": 19696,
+            "intersection_rate_pct": 31.344116006692698,
+            "pair_stats": {
+                "count": 28688,
+                "mean": 14.145182654768544,
+                "std": 29.021166762689063,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 14.0,
+                "q90": 52.0,
+                "q95": 81.0,
+                "q99": 131.0,
+                "max": 206.0
+            }
+        },
+        "29_creases": {
+            "total_samples": 992,
+            "self_intersecting_samples": 336,
+            "clean_samples": 656,
+            "intersection_rate_pct": 33.87096774193548,
+            "pair_stats": {
+                "count": 992,
+                "mean": 13.298387096774194,
+                "std": 22.41016288705528,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 30.0,
+                "q90": 47.0,
+                "q95": 59.0,
+                "q99": 78.0,
+                "max": 85.0
+            }
+        },
+        "30_creases": {
+            "total_samples": 10480,
+            "self_intersecting_samples": 3272,
+            "clean_samples": 7208,
+            "intersection_rate_pct": 31.221374045801525,
+            "pair_stats": {
+                "count": 10480,
+                "mean": 11.906679389312977,
+                "std": 25.588804230574038,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 10.0,
+                "q90": 47.0,
+                "q95": 70.0,
+                "q99": 114.0,
+                "max": 159.0
+            }
+        },
+        "31_creases": {
+            "total_samples": 1856,
+            "self_intersecting_samples": 736,
+            "clean_samples": 1120,
+            "intersection_rate_pct": 39.6551724137931,
+            "pair_stats": {
+                "count": 1856,
+                "mean": 29.70258620689655,
+                "std": 43.990801764269506,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 56.0,
+                "q90": 106.0,
+                "q95": 129.0,
+                "q99": 139.0,
+                "max": 150.0
+            }
+        },
+        "32_creases": {
+            "total_samples": 38032,
+            "self_intersecting_samples": 15065,
+            "clean_samples": 22967,
+            "intersection_rate_pct": 39.61137989061842,
+            "pair_stats": {
+                "count": 38032,
+                "mean": 27.23987694572991,
+                "std": 47.02743489719249,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 35.0,
+                "q90": 102.0,
+                "q95": 140.0,
+                "q99": 191.0,
+                "max": 230.0
+            }
+        },
+        "33_creases": {
+            "total_samples": 3488,
+            "self_intersecting_samples": 1400,
+            "clean_samples": 2088,
+            "intersection_rate_pct": 40.137614678899084,
+            "pair_stats": {
+                "count": 3488,
+                "mean": 15.486811926605505,
+                "std": 26.25790288064527,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 28.0,
+                "q90": 48.0,
+                "q95": 71.0,
+                "q99": 125.0,
+                "max": 164.0
+            }
+        },
+        "34_creases": {
+            "total_samples": 11936,
+            "self_intersecting_samples": 3919,
+            "clean_samples": 8017,
+            "intersection_rate_pct": 32.83344504021448,
+            "pair_stats": {
+                "count": 11936,
+                "mean": 16.93029490616622,
+                "std": 33.872313370210776,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 21.0,
+                "q90": 60.0,
+                "q95": 95.0,
+                "q99": 149.0,
+                "max": 241.0
+            }
+        },
+        "35_creases": {
+            "total_samples": 1312,
+            "self_intersecting_samples": 536,
+            "clean_samples": 776,
+            "intersection_rate_pct": 40.853658536585364,
+            "pair_stats": {
+                "count": 1312,
+                "mean": 19.190548780487806,
+                "std": 35.05279514189725,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 30.0,
+                "q90": 60.0,
+                "q95": 91.0,
+                "q99": 180.0,
+                "max": 211.0
+            }
+        },
+        "36_creases": {
+            "total_samples": 19200,
+            "self_intersecting_samples": 7312,
+            "clean_samples": 11888,
+            "intersection_rate_pct": 38.083333333333336,
+            "pair_stats": {
+                "count": 19200,
+                "mean": 27.52828125,
+                "std": 49.98943359355287,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 39.0,
+                "q90": 102.0,
+                "q95": 144.0,
+                "q99": 208.0,
+                "max": 312.0
+            }
+        },
+        "37_creases": {
+            "total_samples": 992,
+            "self_intersecting_samples": 408,
+            "clean_samples": 584,
+            "intersection_rate_pct": 41.12903225806452,
+            "pair_stats": {
+                "count": 992,
+                "mean": 23.121975806451612,
+                "std": 38.05794924762629,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 37.25,
+                "q90": 86.0,
+                "q95": 102.0,
+                "q99": 143.0,
+                "max": 168.0
+            }
+        },
+        "38_creases": {
+            "total_samples": 5152,
+            "self_intersecting_samples": 1840,
+            "clean_samples": 3312,
+            "intersection_rate_pct": 35.714285714285715,
+            "pair_stats": {
+                "count": 5152,
+                "mean": 19.747476708074533,
+                "std": 41.24076328732528,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 20.0,
+                "q90": 65.0,
+                "q95": 115.0,
+                "q99": 191.0,
+                "max": 278.0
+            }
+        },
+        "39_creases": {
+            "total_samples": 528,
+            "self_intersecting_samples": 192,
+            "clean_samples": 336,
+            "intersection_rate_pct": 36.36363636363637,
+            "pair_stats": {
+                "count": 528,
+                "mean": 20.668560606060606,
+                "std": 38.08973152869609,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 31.0,
+                "q90": 90.0,
+                "q95": 102.0,
+                "q99": 158.0,
+                "max": 166.0
+            }
+        },
+        "40_creases": {
+            "total_samples": 15040,
+            "self_intersecting_samples": 6652,
+            "clean_samples": 8388,
+            "intersection_rate_pct": 44.22872340425532,
+            "pair_stats": {
+                "count": 15040,
+                "mean": 45.39215425531915,
+                "std": 72.6049767661298,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 70.0,
+                "q90": 177.0,
+                "q95": 200.0,
+                "q99": 282.0,
+                "max": 377.0
+            }
+        },
+        "41_creases": {
+            "total_samples": 1424,
+            "self_intersecting_samples": 560,
+            "clean_samples": 864,
+            "intersection_rate_pct": 39.325842696629216,
+            "pair_stats": {
+                "count": 1424,
+                "mean": 22.24929775280899,
+                "std": 38.70656771580644,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 41.0,
+                "q90": 65.0,
+                "q95": 106.349999999999,
+                "q99": 188.0,
+                "max": 217.0
+            }
+        },
+        "42_creases": {
+            "total_samples": 2992,
+            "self_intersecting_samples": 1200,
+            "clean_samples": 1792,
+            "intersection_rate_pct": 40.106951871657756,
+            "pair_stats": {
+                "count": 2992,
+                "mean": 29.66610962566845,
+                "std": 57.23773437575308,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 30.0,
+                "q90": 101.0,
+                "q95": 175.0,
+                "q99": 237.36000000000058,
+                "max": 308.0
+            }
+        },
+        "43_creases": {
+            "total_samples": 288,
+            "self_intersecting_samples": 120,
+            "clean_samples": 168,
+            "intersection_rate_pct": 41.66666666666667,
+            "pair_stats": {
+                "count": 288,
+                "mean": 33.916666666666664,
+                "std": 57.20224840180867,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 50.5,
+                "q90": 154.0,
+                "q95": 183.5999999999999,
+                "q99": 202.20999999999992,
+                "max": 260.0
+            }
+        },
+        "44_creases": {
+            "total_samples": 4032,
+            "self_intersecting_samples": 1848,
+            "clean_samples": 2184,
+            "intersection_rate_pct": 45.83333333333333,
+            "pair_stats": {
+                "count": 4032,
+                "mean": 57.869791666666664,
+                "std": 92.59124982311128,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 100.0,
+                "q90": 200.0,
+                "q95": 271.0,
+                "q99": 370.69000000000005,
+                "max": 387.0
+            }
+        },
+        "45_creases": {
+            "total_samples": 272,
+            "self_intersecting_samples": 120,
+            "clean_samples": 152,
+            "intersection_rate_pct": 44.11764705882353,
+            "pair_stats": {
+                "count": 272,
+                "mean": 26.702205882352942,
+                "std": 57.653722861927704,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 22.0,
+                "q90": 106.0,
+                "q95": 174.89999999999998,
+                "q99": 254.29000000000002,
+                "max": 262.0
+            }
+        },
+        "46_creases": {
+            "total_samples": 1088,
+            "self_intersecting_samples": 499,
+            "clean_samples": 589,
+            "intersection_rate_pct": 45.86397058823529,
+            "pair_stats": {
+                "count": 1088,
+                "mean": 62.505514705882355,
+                "std": 107.64158753310379,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 76.0,
+                "q90": 275.0,
+                "q95": 317.49999999999864,
+                "q99": 396.0,
+                "max": 475.0
+            }
+        },
+        "47_creases": {
+            "total_samples": 80,
+            "self_intersecting_samples": 40,
+            "clean_samples": 40,
+            "intersection_rate_pct": 50.0,
+            "pair_stats": {
+                "count": 80,
+                "mean": 26.35,
+                "std": 34.600252889249234,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 2.5,
+                "q75": 58.0,
+                "q90": 76.90000000000016,
+                "q95": 94.0,
+                "q99": 94.0,
+                "max": 94.0
+            }
+        },
+        "48_creases": {
+            "total_samples": 4784,
+            "self_intersecting_samples": 2602,
+            "clean_samples": 2182,
+            "intersection_rate_pct": 54.38963210702341,
+            "pair_stats": {
+                "count": 4784,
+                "mean": 111.67307692307692,
+                "std": 145.437007744371,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 23.0,
+                "q75": 210.25,
+                "q90": 333.0,
+                "q95": 371.0,
+                "q99": 578.1700000000001,
+                "max": 711.0
+            }
+        },
+        "49_creases": {
+            "total_samples": 128,
+            "self_intersecting_samples": 72,
+            "clean_samples": 56,
+            "intersection_rate_pct": 56.25,
+            "pair_stats": {
+                "count": 128,
+                "mean": 51.5,
+                "std": 65.68770813477967,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 31.5,
+                "q75": 66.0,
+                "q90": 154.0,
+                "q95": 236.0,
+                "q99": 236.0,
+                "max": 236.0
+            }
+        },
+        "50_creases": {
+            "total_samples": 688,
+            "self_intersecting_samples": 312,
+            "clean_samples": 376,
+            "intersection_rate_pct": 45.348837209302324,
+            "pair_stats": {
+                "count": 688,
+                "mean": 53.0843023255814,
+                "std": 79.75787405963908,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 80.0,
+                "q90": 170.0,
+                "q95": 199.5999999999999,
+                "q99": 359.0,
+                "max": 359.0
+            }
+        },
+        "52_creases": {
+            "total_samples": 1024,
+            "self_intersecting_samples": 544,
+            "clean_samples": 480,
+            "intersection_rate_pct": 53.125,
+            "pair_stats": {
+                "count": 1024,
+                "mean": 99.861328125,
+                "std": 130.57168584770238,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 28.5,
+                "q75": 170.0,
+                "q90": 312.0,
+                "q95": 400.8499999999999,
+                "q99": 444.0,
+                "max": 539.0
+            }
+        },
+        "53_creases": {
+            "total_samples": 48,
+            "self_intersecting_samples": 32,
+            "clean_samples": 16,
+            "intersection_rate_pct": 66.66666666666666,
+            "pair_stats": {
+                "count": 48,
+                "mean": 66.64583333333333,
+                "std": 62.893259304731714,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 57.0,
+                "q75": 130.75,
+                "q90": 136.0,
+                "q95": 161.0,
+                "q99": 182.73000000000005,
+                "max": 202.0
+            }
+        },
+        "54_creases": {
+            "total_samples": 320,
+            "self_intersecting_samples": 168,
+            "clean_samples": 152,
+            "intersection_rate_pct": 52.5,
+            "pair_stats": {
+                "count": 320,
+                "mean": 72.54375,
+                "std": 101.73226791897201,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 18.5,
+                "q75": 110.0,
+                "q90": 211.0,
+                "q95": 231.80000000000064,
+                "q99": 444.0,
+                "max": 444.0
+            }
+        },
+        "55_creases": {
+            "total_samples": 48,
+            "self_intersecting_samples": 16,
+            "clean_samples": 32,
+            "intersection_rate_pct": 33.33333333333333,
+            "pair_stats": {
+                "count": 48,
+                "mean": 36.833333333333336,
+                "std": 52.95412060348929,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 94.0,
+                "q90": 127.0,
+                "q95": 127.0,
+                "q99": 127.0,
+                "max": 127.0
+            }
+        },
+        "56_creases": {
+            "total_samples": 848,
+            "self_intersecting_samples": 523,
+            "clean_samples": 325,
+            "intersection_rate_pct": 61.67452830188679,
+            "pair_stats": {
+                "count": 848,
+                "mean": 148.29481132075472,
+                "std": 172.79264313114552,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 71.0,
+                "q75": 270.0,
+                "q90": 368.0,
+                "q95": 514.0,
+                "q99": 651.0,
+                "max": 651.0
+            }
+        },
+        "57_creases": {
+            "total_samples": 48,
+            "self_intersecting_samples": 24,
+            "clean_samples": 24,
+            "intersection_rate_pct": 50.0,
+            "pair_stats": {
+                "count": 48,
+                "mean": 51.8125,
+                "std": 59.26939072643934,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 26.0,
+                "q75": 108.25,
+                "q90": 148.50000000000003,
+                "q95": 152.65,
+                "q99": 161.36,
+                "max": 167.0
+            }
+        },
+        "58_creases": {
+            "total_samples": 240,
+            "self_intersecting_samples": 128,
+            "clean_samples": 112,
+            "intersection_rate_pct": 53.333333333333336,
+            "pair_stats": {
+                "count": 240,
+                "mean": 91.77916666666667,
+                "std": 121.2430976700896,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 7.0,
+                "q75": 214.0,
+                "q90": 253.29999999999998,
+                "q95": 353.15,
+                "q99": 364.4899999999999,
+                "max": 368.0
+            }
+        },
+        "59_creases": {
+            "total_samples": 32,
+            "self_intersecting_samples": 24,
+            "clean_samples": 8,
+            "intersection_rate_pct": 75.0,
+            "pair_stats": {
+                "count": 32,
+                "mean": 38.25,
+                "std": 35.102528398962946,
+                "min": 0.0,
+                "q25": 8.25,
+                "median": 32.5,
+                "q75": 62.5,
+                "q90": 88.0,
+                "q95": 88.0,
+                "q99": 88.0,
+                "max": 88.0
+            }
+        },
+        "60_creases": {
+            "total_samples": 96,
+            "self_intersecting_samples": 56,
+            "clean_samples": 40,
+            "intersection_rate_pct": 58.333333333333336,
+            "pair_stats": {
+                "count": 96,
+                "mean": 96.61458333333333,
+                "std": 110.39780056984706,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 32.5,
+                "q75": 193.5,
+                "q90": 280.5,
+                "q95": 281.0,
+                "q99": 282.15,
+                "max": 285.0
+            }
+        },
+        "62_creases": {
+            "total_samples": 32,
+            "self_intersecting_samples": 16,
+            "clean_samples": 16,
+            "intersection_rate_pct": 50.0,
+            "pair_stats": {
+                "count": 32,
+                "mean": 119.71875,
+                "std": 151.15290982457964,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 54.5,
+                "q75": 172.0,
+                "q90": 369.0,
+                "q95": 373.45,
+                "q99": 378.14,
+                "max": 380.0
+            }
+        },
+        "64_creases": {
+            "total_samples": 224,
+            "self_intersecting_samples": 112,
+            "clean_samples": 112,
+            "intersection_rate_pct": 50.0,
+            "pair_stats": {
+                "count": 224,
+                "mean": 338.7455357142857,
+                "std": 426.2806466545403,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 14.5,
+                "q75": 605.25,
+                "q90": 996.7,
+                "q95": 999.0,
+                "q99": 1376.0,
+                "max": 1377.0
+            }
+        },
+        "66_creases": {
+            "total_samples": 80,
+            "self_intersecting_samples": 48,
+            "clean_samples": 32,
+            "intersection_rate_pct": 60.0,
+            "pair_stats": {
+                "count": 80,
+                "mean": 86.1,
+                "std": 100.20773423244336,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 33.5,
+                "q75": 172.25,
+                "q90": 234.00000000000043,
+                "q95": 279.0,
+                "q99": 279.0,
+                "max": 279.0
+            }
+        },
+        "68_creases": {
+            "total_samples": 16,
+            "self_intersecting_samples": 16,
+            "clean_samples": 0,
+            "intersection_rate_pct": 100.0,
+            "pair_stats": {
+                "count": 16,
+                "mean": 189.0,
+                "std": 154.0,
+                "min": 35.0,
+                "q25": 35.0,
+                "median": 189.0,
+                "q75": 343.0,
+                "q90": 343.0,
+                "q95": 343.0,
+                "q99": 343.0,
+                "max": 343.0
+            }
+        },
+        "72_creases": {
+            "total_samples": 16,
+            "self_intersecting_samples": 8,
+            "clean_samples": 8,
+            "intersection_rate_pct": 50.0,
+            "pair_stats": {
+                "count": 16,
+                "mean": 132.5,
+                "std": 132.5,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 132.5,
+                "q75": 265.0,
+                "q90": 265.0,
+                "q95": 265.0,
+                "q99": 265.0,
+                "max": 265.0
+            }
+        }
+    },
+    "breakdown_by_scale_percent": {
+        "-1.0": {
+            "total_samples": 60328,
+            "self_intersecting_samples": 39198,
+            "clean_samples": 21130,
+            "intersection_rate_pct": 64.97480440259913,
+            "pair_stats": {
+                "count": 60328,
+                "mean": 43.080145206206076,
+                "std": 68.92913408295848,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 18.0,
+                "q75": 57.0,
+                "q90": 123.0,
+                "q95": 177.0,
+                "q99": 320.7299999999959,
+                "max": 1376.0
+            }
+        },
+        "-0.5": {
+            "total_samples": 60328,
+            "self_intersecting_samples": 1105,
+            "clean_samples": 59223,
+            "intersection_rate_pct": 1.8316536268399415,
+            "pair_stats": {
+                "count": 60328,
+                "mean": 0.36059541174910487,
+                "std": 4.031387115481577,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 0.0,
+                "q95": 0.0,
+                "q99": 13.0,
+                "max": 196.0
+            }
+        },
+        "0.5": {
+            "total_samples": 60328,
+            "self_intersecting_samples": 1105,
+            "clean_samples": 59223,
+            "intersection_rate_pct": 1.8316536268399415,
+            "pair_stats": {
+                "count": 60328,
+                "mean": 0.36062856385094816,
+                "std": 4.032535276137866,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 0.0,
+                "q90": 0.0,
+                "q95": 0.0,
+                "q99": 13.0,
+                "max": 196.0
+            }
+        },
+        "1.0": {
+            "total_samples": 60328,
+            "self_intersecting_samples": 39201,
+            "clean_samples": 21127,
+            "intersection_rate_pct": 64.97977721787561,
+            "pair_stats": {
+                "count": 60328,
+                "mean": 43.08641095345445,
+                "std": 68.94748492842581,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 18.0,
+                "q75": 57.0,
+                "q90": 123.0,
+                "q95": 177.0,
+                "q99": 320.0,
+                "max": 1377.0
+            }
+        }
+    },
+    "breakdown_by_rotation": {
+        "rot_0_deg": {
+            "total_samples": 60328,
+            "self_intersecting_samples": 20155,
+            "clean_samples": 40173,
+            "intersection_rate_pct": 33.409030632542105,
+            "pair_stats": {
+                "count": 60328,
+                "mean": 21.73058944437077,
+                "std": 53.31465929125668,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 19.0,
+                "q90": 74.0,
+                "q95": 123.0,
+                "q99": 236.72999999999593,
+                "max": 1376.0
+            }
+        },
+        "rot_90_deg": {
+            "total_samples": 60328,
+            "self_intersecting_samples": 20151,
+            "clean_samples": 40177,
+            "intersection_rate_pct": 33.40240021217345,
+            "pair_stats": {
+                "count": 60328,
+                "mean": 21.72250033152102,
+                "std": 53.296793768468916,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 19.0,
+                "q90": 74.0,
+                "q95": 123.0,
+                "q99": 237.0,
+                "max": 1376.0
+            }
+        },
+        "rot_180_deg": {
+            "total_samples": 60328,
+            "self_intersecting_samples": 20151,
+            "clean_samples": 40177,
+            "intersection_rate_pct": 33.40240021217345,
+            "pair_stats": {
+                "count": 60328,
+                "mean": 21.717179419175174,
+                "std": 53.29429675512467,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 19.0,
+                "q90": 74.0,
+                "q95": 123.0,
+                "q99": 238.0,
+                "max": 1377.0
+            }
+        },
+        "rot_270_deg": {
+            "total_samples": 60328,
+            "self_intersecting_samples": 20152,
+            "clean_samples": 40176,
+            "intersection_rate_pct": 33.40405781726562,
+            "pair_stats": {
+                "count": 60328,
+                "mean": 21.71751094019361,
+                "std": 53.286372915412,
+                "min": 0.0,
+                "q25": 0.0,
+                "median": 0.0,
+                "q75": 19.0,
+                "q90": 74.0,
+                "q95": 123.0,
+                "q99": 237.72999999999593,
+                "max": 1377.0
+            }
+        }
+    }
+}

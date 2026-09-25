@@ -1,0 +1,15 @@
+{
+    "dataset_type": "datasetsmt",
+    "cache_folder": "cache",
+    "cache_filename_prefix": "sim_cache_",
+    "cache_path": null,
+    "template_path": "test_fold/template_9x9.json",
+    "output_dir": "output",
+    "output_json_name": "self_intersection_stats_datasetsmt.json",
+    "output_csv_name": "self_intersection_details_datasetsmt.csv",
+    "save_csv": true,
+    "max_samples": null,
+    "vis_steps": 5000,
+    "vis_save_path": "output/simulation_sample_datasetsmt.html",
+    "seed": null
+}
