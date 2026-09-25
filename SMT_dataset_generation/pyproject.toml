@@ -1,0 +1,30 @@
+[project]
+name = "smtdataset"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "jax>=0.10.0",
+    "nbformat>=5.10.4",
+    "numpy>=2.4.4",
+    "ortools>=9.15.6755",
+    "plotly>=6.7.0",
+    "torch>=2.11.0",
+    "tqdm>=4.67.3",
+    "z3-solver>=4.16.0.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu130", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchvision = [
+  { index = "pytorch-cu130", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
