@@ -15,7 +15,7 @@ imgui.ini
 
 /inference_output/
 
-/cache/
+/cache/*.pt
 /data_images/
 /data/data_2/
 /optimization_results/

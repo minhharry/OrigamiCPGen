@@ -203,4 +203,4 @@ def main(pattern_folder: str, output_folder_name_: str):
 if __name__ == "__main__":
     old_map_value = get_all_map_value_in_folder("")
     print(f"Loaded {len(old_map_value)} unique map values from existing patterns.")
-    main("PTU_dataset_generation/pattern_9x9", "PTU_dataset_generation/output_9x9")
+    main("./pattern_9x9", "./output_9x9")
