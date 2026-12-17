@@ -102,5 +102,12 @@ uv run python benchmark_jax_patterns.py --num_steps 10000
 ## 6. Citation
 
 ```bibtex
-# TODO
+@InProceedings{Truong_2026_ACCV,
+    author    = {Truong, Binh Minh and Tran, Nguyen Bao and Nguyen, Duc Dung},
+    title     = {Generating Crease Data: from 3D Model to Origami Art},
+    booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+    month     = {December},
+    year      = {2026},
+    pages     = {1016-1031}
+}
 ```
