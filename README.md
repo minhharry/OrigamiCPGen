@@ -8,7 +8,7 @@
 
 _\*Equal contribution_
 
-![](https://img.shields.io/badge/paper-Coming%20Soon-lightgrey.svg)
+[![Paper](https://img.shields.io/badge/Paper-CVF%20Open%20Access-brightgreen)](https://openaccess.thecvf.com/content/ACCV2026/html/Truong_Generating_Crease_Data_from_3D_Model_to_Origami_Art_ACCV_2026_paper.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 
 </div>
