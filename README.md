@@ -31,9 +31,9 @@ cd OrigamiCPGen
 uv sync
 ```
 
-Pretrained checkpoints are available at [ckpt]() (TODO), download and place them in the `ckpt` folder.
+Pretrained checkpoints are available at [ckpt](https://huggingface.co/datasets/minhharry1/OrigamiCPGen), download and place them in the `ckpt` folder.
 
-Dataset cache files are available at [dataset_cache]() (TODO), download and place them in the `./cache` folder.
+Dataset cache files are available at [dataset_cache](https://huggingface.co/datasets/minhharry1/OrigamiCPGen), download and place them in the `./cache` folder.
 
 ---
 
